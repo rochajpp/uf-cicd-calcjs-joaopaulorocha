@@ -13,3 +13,5 @@ jobs:
       # Passo 1: Fazer checkout do código
       - name: Check out the repository
         uses: actions/checkout@v3
+      - name: Install dependencies
+        run: npm install
