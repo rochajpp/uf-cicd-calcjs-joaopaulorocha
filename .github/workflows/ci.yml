@@ -35,10 +35,6 @@ jobs:
         uses: SonarSource/sonarcloud-github-action@master
         env:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
-        with:
-          args: >
-            -Dsonar.organization=SEU_USUARIO_OU_ORGANIZACAO
-            -Dsonar.projectKey=SEU_PROJECT_KEY
 
       # Passo 5: Rodar os testes unitários
       - name: Run tests
